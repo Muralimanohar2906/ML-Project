@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scam Scanner</title>
+   <!-- Link to external CSS for styling -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header section -->
+  <h2>Scam Scanner</h2>
+  
+  <!-- Input field for the email subject -->
+  <div class="row">
+    <label>Subject</label>
+    <input id="subject" placeholder="(extracted from page)" />
+  </div>
+
+  <!-- Input field for the email sender -->
+  <div class="row">
+    <label>Sender</label>
+    <input id="sender" placeholder="(extracted from page)" />
+  </div>
+
+  <!-- Area to show extracted email body -->
+  <div class="row">
+    <label>Email Body</label>
+    <textarea id="emailText" rows="7" placeholder="Open an email in Gmail, then click Extract. Or paste content here."></textarea>
+  </div>
+
+   <!-- Buttons for user actions -->
+  <div class="buttons">
+    <button id="extractBtn">Extract from Page</button>
+  <!-- Button to analyze extracted info using the ML model -->
+    <button id="analyzeBtn">Analyze</button>
+  </div>
+
+  <div id="result" class="result hidden">
+    <span id="badge" class="badge">risk</span>
+    <div id="explanation"></div>
+  </div>
+  <!-- Link external JavaScript to control popup behavior -->
+  <script src="popup.js"></script>
+</body>
+</html>

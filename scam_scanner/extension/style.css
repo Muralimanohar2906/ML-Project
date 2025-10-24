@@ -1,0 +1,88 @@
+/*Layout of the page*/
+body 
+{ 
+  font-family: system-ui, Arial, sans-serif; 
+  margin: 12px; 
+  width: 340px; 
+}
+/*Title of the section*/
+h2 
+{ 
+  margin: 0 0 10px; 
+}
+/*Styling labels for input fields*/
+label 
+{ 
+  display: block; 
+  font-size: 12px; 
+  color: #555; 
+  margin-bottom: 4px; 
+}
+
+.row 
+{ 
+  margin-bottom: 10px; 
+}
+/*Input fields of subject, sender and textarea*/
+input, textarea { 
+  width: 100%; 
+  box-sizing: border-box; 
+  padding: 8px; 
+  border: 1px solid #ddd; 
+  border-radius: 8px; 
+}
+/*Button Container*/
+.buttons 
+{ 
+  display: flex; 
+  gap: 8px; 
+  margin-top: 8px; 
+}
+/*Styling of the general buttons*/
+button 
+{ padding: 8px 10px; 
+ border: none; 
+ border-radius: 8px; 
+ cursor: pointer; 
+ background: #111827; 
+ color: white; 
+}
+/*Button hover effect*/
+button:hover { 
+  opacity: 0.9; 
+}
+/*Result box*/
+.result { 
+  margin-top: 12px; 
+  padding: 10px; 
+  border: 1px solid #eee; 
+  border-radius: 8px; 
+}
+/*Styling of the risk badge (Low/Medium/High)*/
+.badge { 
+  padding: 4px 8px; 
+  border-radius: 999px; 
+  font-size: 12px; 
+  font-weight: 600; 
+}
+/*Hidden elements*/
+.hidden 
+{ 
+  display: none; 
+}
+/*Color variations for risk levels*/
+.badge.low 
+{ 
+  background: #e6f7ec; 
+  color: #096a2e; 
+}
+.badge.medium 
+{ 
+  background: #fff7e6; 
+  color: #8a6d00; 
+}
+.badge.high 
+{ 
+  background: #ffe6e6; 
+  color: #a8071a; 
+}
